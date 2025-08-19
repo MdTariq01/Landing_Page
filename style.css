@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #1d0a48;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: transparent;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff4ecb;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.hero-text {
+  max-width: 600px;
+  padding: 60px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-text h1 span {
+  color: #ff4ecb;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color: #bbb;
+}
+
+.buttons {
+  margin: 25px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.buy {
+  background: linear-gradient(45deg, #9b00ff, #ff4ecb);
+  color: #fff;
+  margin-right: 15px;
+}
+
+.play {
+  border: 2px solid #ff4ecb;
+  color: #ff4ecb;
+}
+
+.buy:hover, .play:hover {
+  opacity: 0.8;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.stats strong {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+/* Hero Image */
+.hero-image {
+  width: 90%;
+  height: 100%;
+  mix-blend-mode: color-dodge;
+}
+
+.hero-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 105vh;
+  margin-top: -11px;
+}
+
+.gradient {
+  color: #ff4ecb;
+}
